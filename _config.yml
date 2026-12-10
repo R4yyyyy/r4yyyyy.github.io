@@ -1,0 +1,10 @@
+title: 我的博客
+description: 记录学习、实践和日常思考。
+lang: zh-CN
+timezone: Asia/Shanghai
+markdown: kramdown
+permalink: /posts/:title/
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
