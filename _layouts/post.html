@@ -1,0 +1,13 @@
+---
+layout: default
+---
+<article class="reading">
+  <a class="back-link" href="{{ '/' | relative_url }}#posts">返回文章列表</a>
+  <header class="reading-header">
+    <time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%Y.%m.%d' }}</time>
+    <h1>{{ page.title | escape }}</h1>
+  </header>
+  <div class="prose">
+    {{ content }}
+  </div>
+</article>
