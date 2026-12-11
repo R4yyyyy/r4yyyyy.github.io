@@ -1,6 +1,12 @@
 ---
 layout: default
 permalink: /
+note_categories:
+  php: PHP
+  go: Go
+  database: 数据库
+  redis: Redis
+  queue: Queue
 ---
 <div class="intro">
   <h1>{{ site.title | escape }}</h1>
@@ -9,9 +15,16 @@ permalink: /
 <section id="posts" class="posts" aria-labelledby="posts-title">
   <h2 id="posts-title">文章</h2>
   {% if site.posts.size > 0 %}
-  <ul class="post-list">
+  <div class="post-filters" role="group" aria-label="按分类查看文章" data-post-filters hidden>
+    <button type="button" data-category="" aria-pressed="true">全部</button>
+    {% for category in page.note_categories %}
+    <button type="button" data-category="{{ category[0] | escape }}" aria-pressed="false">{{ category[1] | escape }}</button>
+    {% endfor %}
+  </div>
+  <p class="post-filter-status" role="status" data-filter-status></p>
+  <ul class="post-list" data-post-list>
     {% for post in site.posts %}
-    <li class="post-row">
+    <li class="post-row" data-categories="{{ post.categories | join: ' ' | escape }}">
       <time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: '%Y.%m.%d' }}</time>
       <div>
         <h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
@@ -20,6 +33,7 @@ permalink: /
     </li>
     {% endfor %}
   </ul>
+  <script type="module" src="{{ '/assets/post-filter.js' | relative_url }}"></script>
   {% else %}
   <p>暂无文章。</p>
   {% endif %}
