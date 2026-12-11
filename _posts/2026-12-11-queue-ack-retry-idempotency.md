@@ -1,5 +1,6 @@
 ---
 layout: post
+categories: [queue]
 title: "Queue 笔记：消息确认、重试与幂等"
 description: "用发布通知说明消息何时确认、为什么可能重投，以及如何避免重复处理。"
 date: 2026-12-11 00:05:00 +0800

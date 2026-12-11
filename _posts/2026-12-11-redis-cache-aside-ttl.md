@@ -1,5 +1,6 @@
 ---
 layout: post
+categories: [redis]
 title: "Redis 笔记：旁路缓存、TTL 与失效"
 description: "以文章详情为例，记录缓存读取、更新后的失效顺序，以及如何处理热点键和缓存故障。"
 date: 2026-12-11 00:04:00 +0800

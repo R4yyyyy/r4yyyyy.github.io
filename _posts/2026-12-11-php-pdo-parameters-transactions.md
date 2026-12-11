@@ -1,5 +1,6 @@
 ---
 layout: post
+categories: [php]
 title: "PHP 笔记：PDO 参数绑定与事务边界"
 description: "用一段文章查询代码说明值绑定、异常处理，以及多步写入时该在哪里提交事务。"
 date: 2026-12-11 00:01:00 +0800

@@ -1,5 +1,6 @@
 ---
 layout: post
+categories: [go]
 title: "Go 笔记：用 Context 传递取消和超时"
 description: "从 HTTP 请求到数据库查询，记录 Context 的传递方式、取消机制和超时排查要点。"
 date: 2026-12-11 00:02:00 +0800

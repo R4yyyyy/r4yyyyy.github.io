@@ -1,5 +1,6 @@
 ---
 layout: post
+categories: [database]
 title: "数据库笔记：从查询语句设计 MySQL 联合索引"
 description: "以文章列表为例，理解联合索引的列顺序、最左前缀和 EXPLAIN 的常用检查项。"
 date: 2026-12-11 00:03:00 +0800
