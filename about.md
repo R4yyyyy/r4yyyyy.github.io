@@ -1,6 +1,7 @@
 ---
 layout: default
 title: 关于
+description: 了解「我的博客」及其收录的内容。
 permalink: /about/
 ---
 <article class="reading">
