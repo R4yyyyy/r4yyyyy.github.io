@@ -79,7 +79,36 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: .3em; }
 
 .posts { padding-block: 2.4rem 5.2rem; scroll-margin-top: 1.5rem; }
 .posts h2 { margin: 0 0 .9rem; font-size: 1rem; letter-spacing: .16em; }
-.post-list { list-style: none; margin: 0; padding: 0; }
+.post-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  margin-block: 1rem;
+}
+
+.post-filters button {
+  min-block-size: 44px;
+  padding: .35rem .85rem;
+  border: 1px solid var(--rule);
+  border-radius: .35rem;
+  color: var(--accent);
+  background: transparent;
+  font: inherit;
+  cursor: pointer;
+}
+
+.post-filters button:hover { border-color: var(--accent); }
+.post-filters button[aria-pressed="true"] {
+  border-color: var(--accent);
+  color: var(--paper);
+  background: var(--accent);
+}
+
+.post-filters button:focus-visible { outline: 2px solid var(--accent); outline-offset: .2rem; }
+.post-filter-status { margin-block: .65rem; color: var(--muted); font-size: .9rem; }
+.post-filter-status:empty { display: none; }
+.post-list { list-style: none; margin: 0; padding: 0; border-bottom: 1px solid var(--rule); }
+.post-filters[hidden], .post-list[hidden], .post-row[hidden] { display: none; }
 
 .post-row {
   display: grid;
@@ -89,7 +118,6 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: .3em; }
   padding-block: 1.45rem;
 }
 
-.post-row:last-child { border-bottom: 1px solid var(--rule); }
 time { color: var(--muted); font-size: .85rem; font-variant-numeric: tabular-nums; }
 .post-row time { padding-top: .28rem; }
 .post-row h3 { margin: 0; font-size: clamp(1.15rem, 3vw, 1.45rem); overflow-wrap: anywhere; }
